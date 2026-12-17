@@ -1,4 +1,4 @@
-import { Megaphone, Search, Compass, Gauge, ChartLine, type LucideIcon } from "lucide-react";
+import { Megaphone, Search, MapPin, Compass, Gauge, ChartLine, type LucideIcon } from "lucide-react";
 
 export type Service = { icon: LucideIcon; title: string; description: string; points: string[] };
 
@@ -14,8 +14,15 @@ export const services: Service[] = [
     icon: Search,
     title: "Google Ads",
     description:
-      "Presença no momento exato em que o cliente pesquisa pelo que você oferece, com campanhas de pesquisa, Performance Max e Google Meu Negócio.",
+      "Presença no momento exato em que o cliente pesquisa pelo que você oferece, com campanhas de pesquisa, Performance Max e anúncios locais.",
     points: ["Pesquisa de palavras-chave", "Anúncios para buscas locais", "Controle de termos irrelevantes"],
+  },
+  {
+    icon: MapPin,
+    title: "Google Meu Negócio",
+    description:
+      "Otimização do Perfil da Empresa no Google para você aparecer no Maps e nas buscas da sua região, com informações completas e mais credibilidade.",
+    points: ["Perfil completo e otimizado", "Estratégia de avaliações", "Mais visibilidade no Google Maps"],
   },
   {
     icon: Compass,

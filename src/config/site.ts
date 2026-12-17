@@ -7,8 +7,8 @@ const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
   : undefined;
 
 export const siteConfig = {
-  name: "Seu Nome",
-  brand: "Seu Nome | Gestão de Tráfego",
+  name: "Gabriel Baruch",
+  brand: "Gabriel Baruch | Gestão de Tráfego",
   role: "Gestor de Tráfego Pago",
   title: "Gestor de Tráfego Pago | Meta Ads e Google Ads com estratégia",
   description:

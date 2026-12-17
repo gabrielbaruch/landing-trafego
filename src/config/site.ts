@@ -15,16 +15,18 @@ export const siteConfig = {
     "Gestão profissional de tráfego pago em Meta Ads e Google Ads para empresas, negócios locais, prestadores de serviços e profissionais liberais. Estratégia, dados e acompanhamento próximo.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || vercelUrl || "http://localhost:3000").replace(/\/$/, ""),
   locale: "pt_BR",
-  region: "Atendimento em todo o Brasil",
-  email: "contato@seuemail.com",
+  region: "Atendimento online em todo o Brasil",
+  /** Deixe vazio ("") para ocultar o e-mail do site. */
+  email: "" as string,
   whatsapp: {
     number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "5500000000000",
     defaultMessage:
       "Olá! Vim pelo site e gostaria de conversar sobre gestão de tráfego pago para o meu negócio.",
   },
+  /** Deixe vazio ("") para ocultar o ícone da rede social. */
   social: {
-    instagram: "https://instagram.com/seuperfil",
-    linkedin: "https://linkedin.com/in/seuperfil",
+    instagram: "https://www.instagram.com/ogabrielbaruch/" as string,
+    linkedin: "" as string,
   },
   analytics: {
     ga4Id: process.env.NEXT_PUBLIC_GA4_ID || "",

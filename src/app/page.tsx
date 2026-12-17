@@ -23,10 +23,10 @@ const jsonLd = {
       description: siteConfig.description,
       url: siteConfig.url,
       image: `${siteConfig.url}/opengraph-image`,
-      email: siteConfig.email,
+      ...(siteConfig.email ? { email: siteConfig.email } : {}),
       areaServed: "BR",
       founder: { "@type": "Person", name: siteConfig.name, jobTitle: siteConfig.role },
-      sameAs: Object.values(siteConfig.social),
+      sameAs: Object.values(siteConfig.social).filter(Boolean),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Serviços de tráfego pago",

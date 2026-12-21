@@ -2,10 +2,20 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-type Props = { children: ReactNode; className?: string; delay?: number; as?: "div" | "li" };
+type Props = {
+  children: ReactNode;
+  className?: string;
+  delay?: number;
+  as?: "div" | "li";
+};
 
 /** Revela o conteúdo suavemente ao entrar na tela. Respeita prefers-reduced-motion via CSS. */
-export function Reveal({ children, className = "", delay = 0, as: Tag = "div" }: Props) {
+export function Reveal({
+  children,
+  className = "",
+  delay = 0,
+  as: Tag = "div",
+}: Props) {
   const ref = useRef<HTMLDivElement & HTMLLIElement>(null);
   const [visible, setVisible] = useState(false);
 

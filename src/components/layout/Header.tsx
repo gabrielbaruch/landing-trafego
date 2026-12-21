@@ -29,7 +29,9 @@ export function Header() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${
-        scrolled || open ? "border-b border-white/[0.06] bg-background/85 backdrop-blur-lg" : "bg-transparent"
+        scrolled || open
+          ? "border-b border-white/[0.06] bg-background/85 backdrop-blur-lg"
+          : "bg-transparent"
       }`}
     >
       <Container className="flex h-16 items-center justify-between sm:h-20">
@@ -46,7 +48,11 @@ export function Header() {
           </ul>
         </nav>
         <div className="hidden md:block">
-          <Button href={whatsappLink()} trackAs="header" className="!px-5 !py-2.5 text-sm">
+          <Button
+            href={whatsappLink()}
+            trackAs="header"
+            className="!px-5 !py-2.5 text-sm"
+          >
             Fale comigo
           </Button>
         </div>
@@ -62,7 +68,11 @@ export function Header() {
         </button>
       </Container>
       {open && (
-        <nav id="menu-mobile" aria-label="Navegação móvel" className="border-t border-white/[0.06] md:hidden">
+        <nav
+          id="menu-mobile"
+          aria-label="Navegação móvel"
+          className="border-t border-white/[0.06] md:hidden"
+        >
           <Container className="py-4">
             <ul className="flex flex-col">
               {siteConfig.nav.map((item) => (
@@ -77,7 +87,11 @@ export function Header() {
                 </li>
               ))}
             </ul>
-            <Button href={whatsappLink()} trackAs="menu_mobile" className="mt-4 w-full">
+            <Button
+              href={whatsappLink()}
+              trackAs="menu_mobile"
+              className="mt-4 w-full"
+            >
               Fale comigo no WhatsApp
             </Button>
           </Container>

@@ -9,6 +9,7 @@ export function Audience() {
   return (
     <Section id="publico" labelledBy="publico-title">
       <SectionHeading
+        index="03"
         id="publico-title"
         eyebrow="Para quem é"
         title="Estratégias adaptadas à realidade de cada negócio"
@@ -20,16 +21,26 @@ export function Audience() {
             <Card>
               <div className="flex items-center gap-4">
                 <IconBadge icon={a.icon} tone="gold" />
-                <h3 className="font-display text-xl font-semibold text-white">{a.title}</h3>
+                <h3 className="font-display text-xl font-semibold text-white">
+                  {a.title}
+                </h3>
               </div>
               <dl className="mt-5 space-y-4">
                 <div>
-                  <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-muted/80">O desafio</dt>
-                  <dd className="mt-1 leading-relaxed text-white/85">{a.challenge}</dd>
+                  <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-muted/80">
+                    O desafio
+                  </dt>
+                  <dd className="mt-1 leading-relaxed text-white/85">
+                    {a.challenge}
+                  </dd>
                 </div>
                 <div>
-                  <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-400">Como ajudo</dt>
-                  <dd className="mt-1 leading-relaxed text-white/85">{a.solution}</dd>
+                  <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-400">
+                    Como ajudo
+                  </dt>
+                  <dd className="mt-1 leading-relaxed text-white/85">
+                    {a.solution}
+                  </dd>
                 </div>
               </dl>
             </Card>

@@ -11,6 +11,7 @@ import { Audience } from "@/components/sections/Audience";
 import { Methodology } from "@/components/sections/Methodology";
 import { Differentials } from "@/components/sections/Differentials";
 import { ContactCTA } from "@/components/sections/ContactCTA";
+import { CTABand } from "@/components/sections/CTABand";
 import { FAQ } from "@/components/sections/FAQ";
 
 const jsonLd = {
@@ -25,14 +26,22 @@ const jsonLd = {
       image: `${siteConfig.url}/opengraph-image`,
       ...(siteConfig.email ? { email: siteConfig.email } : {}),
       areaServed: "BR",
-      founder: { "@type": "Person", name: siteConfig.name, jobTitle: siteConfig.role },
+      founder: {
+        "@type": "Person",
+        name: siteConfig.name,
+        jobTitle: siteConfig.role,
+      },
       sameAs: Object.values(siteConfig.social).filter(Boolean),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Serviços de tráfego pago",
         itemListElement: services.map((s) => ({
           "@type": "Offer",
-          itemOffered: { "@type": "Service", name: s.title, description: s.description },
+          itemOffered: {
+            "@type": "Service",
+            name: s.title,
+            description: s.description,
+          },
         })),
       },
     },
@@ -52,7 +61,9 @@ export default function Home() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
       />
       <Header />
       <main id="conteudo">
@@ -61,6 +72,7 @@ export default function Home() {
         <Services />
         <Audience />
         <Methodology />
+        <CTABand />
         <Differentials />
         <ContactCTA />
         <FAQ />

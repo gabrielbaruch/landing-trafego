@@ -40,7 +40,9 @@ export function Accordion({ items }: { items: Item[] }) {
               className={`grid transition-[grid-template-rows] duration-300 ease-out ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
             >
               <div className="overflow-hidden" inert={!isOpen}>
-                <p className="px-6 pb-6 leading-relaxed text-muted">{item.answer}</p>
+                <p className="px-6 pb-6 leading-relaxed text-muted">
+                  {item.answer}
+                </p>
               </div>
             </div>
           </div>

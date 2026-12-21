@@ -8,8 +8,13 @@ import { IconBadge } from "@/components/ui/IconBadge";
 
 export function Services() {
   return (
-    <Section id="servicos" labelledBy="servicos-title" className="bg-surface/30">
+    <Section
+      id="servicos"
+      labelledBy="servicos-title"
+      className="bg-surface/30"
+    >
       <SectionHeading
+        index="02"
         id="servicos-title"
         eyebrow="Serviços"
         title="Tudo o que suas campanhas precisam para performar"
@@ -19,13 +24,26 @@ export function Services() {
         {services.map((s, i) => (
           <Reveal as="li" key={s.title} delay={i * 80}>
             <Card>
-              <IconBadge icon={s.icon} />
-              <h3 className="mt-5 font-display text-xl font-semibold text-white">{s.title}</h3>
+              <div className="flex items-start justify-between">
+                <IconBadge icon={s.icon} />
+                <span
+                  aria-hidden="true"
+                  className="font-display text-sm font-medium text-white/20"
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+              </div>
+              <h3 className="mt-5 font-display text-xl font-semibold text-white">
+                {s.title}
+              </h3>
               <p className="mt-3 leading-relaxed text-muted">{s.description}</p>
               <ul className="mt-5 space-y-2 text-sm text-white/85">
                 {s.points.map((p) => (
                   <li key={p} className="flex gap-2">
-                    <Check className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden="true" />
+                    <Check
+                      className="mt-0.5 size-4 shrink-0 text-gold"
+                      aria-hidden="true"
+                    />
                     {p}
                   </li>
                 ))}

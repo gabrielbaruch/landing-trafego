@@ -17,10 +17,17 @@ const base =
 const variants = {
   primary:
     "bg-emerald-500 text-[#04130d] shadow-[0_8px_30px_-8px_rgba(16,185,129,0.6)] hover:bg-emerald-400 hover:-translate-y-0.5",
-  secondary: "border border-white/15 text-white hover:border-gold/60 hover:text-gold",
+  secondary:
+    "border border-white/15 text-white hover:border-gold/60 hover:text-gold",
 };
 
-export function Button({ href, children, variant = "primary", className = "", trackAs }: Props) {
+export function Button({
+  href,
+  children,
+  variant = "primary",
+  className = "",
+  trackAs,
+}: Props) {
   const external = href.startsWith("http");
   return (
     <a

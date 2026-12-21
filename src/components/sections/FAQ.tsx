@@ -7,7 +7,12 @@ import { Accordion } from "@/components/ui/Accordion";
 export function FAQ() {
   return (
     <Section id="faq" labelledBy="faq-title">
-      <SectionHeading id="faq-title" eyebrow="Dúvidas frequentes" title="Perguntas que costumo ouvir" />
+      <SectionHeading
+        index="07"
+        id="faq-title"
+        eyebrow="Dúvidas frequentes"
+        title="Perguntas que costumo ouvir"
+      />
       <Reveal className="mx-auto max-w-3xl">
         <Accordion items={faqs} />
       </Reveal>

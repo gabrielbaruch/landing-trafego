@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Check } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { Section } from "@/components/ui/Section";
@@ -26,26 +27,21 @@ export function About() {
     >
       <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal>
-          {/* Substitua por uma foto profissional: use next/image com o arquivo em /public */}
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl border border-white/[0.08] bg-gradient-to-br from-surface to-[#0d1f18]">
-            <div
-              aria-hidden="true"
-              className="absolute -right-16 -top-16 size-64 rounded-full bg-emerald-500/20 blur-3xl"
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl border border-white/[0.08] bg-[#0b0b0b]">
+            <Image
+              src="/gabriel-baruch.jpg"
+              alt={`${siteConfig.name}, ${siteConfig.role.toLowerCase()}`}
+              fill
+              sizes="(min-width: 1024px) 448px, 90vw"
+              className="object-cover object-top"
             />
-            <div
-              aria-hidden="true"
-              className="absolute -bottom-20 -left-10 size-56 rounded-full bg-gold/10 blur-3xl"
-            />
-            <div className="relative grid h-full grid-cols-2 content-end gap-3 p-6">
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-background via-background/10 to-transparent" />
+            <div aria-hidden="true" className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/60 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 grid grid-cols-2 gap-3 p-5">
               {pillars.map((p) => (
-                <div
-                  key={p.value}
-                  className="rounded-2xl border border-white/[0.08] bg-background/60 p-4 backdrop-blur"
-                >
-                  <p className="font-display text-lg font-semibold text-gold">
-                    {p.value}
-                  </p>
-                  <p className="text-sm text-muted">{p.label}</p>
+                <div key={p.value} className="rounded-2xl border border-white/[0.08] bg-background/70 p-3.5 backdrop-blur-md">
+                  <p className="font-display text-base font-semibold text-gold">{p.value}</p>
+                  <p className="text-xs text-muted">{p.label}</p>
                 </div>
               ))}
             </div>

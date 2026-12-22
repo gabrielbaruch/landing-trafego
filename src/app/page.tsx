@@ -12,6 +12,8 @@ import { Methodology } from "@/components/sections/Methodology";
 import { Differentials } from "@/components/sections/Differentials";
 import { ContactCTA } from "@/components/sections/ContactCTA";
 import { CTABand } from "@/components/sections/CTABand";
+import { Commitments } from "@/components/sections/Commitments";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
 
 const jsonLd = {
@@ -68,12 +70,14 @@ export default function Home() {
       <Header />
       <main id="conteudo">
         <Hero />
+        <Commitments />
         <About />
         <Services />
         <Audience />
         <Methodology />
         <CTABand />
         <Differentials />
+        <Testimonials />
         <ContactCTA />
         <FAQ />
       </main>

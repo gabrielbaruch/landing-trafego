@@ -55,7 +55,7 @@ export function About() {
           </p>
           <h2
             id="sobre-title"
-            className="font-display text-3xl font-semibold leading-tight tracking-tight text-white sm:text-[2.75rem] sm:leading-[1.15]"
+            className="font-serif text-4xl font-medium leading-[1.1] text-white sm:text-[3.4rem]"
           >
             Tráfego pago tratado como investimento, não como aposta
           </h2>

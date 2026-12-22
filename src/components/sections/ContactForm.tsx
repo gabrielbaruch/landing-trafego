@@ -147,7 +147,7 @@ export function ContactForm() {
       </div>
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-emerald-500 px-6 py-4 font-semibold text-[#04130d] shadow-[0_8px_30px_-8px_rgba(16,185,129,0.6)] transition hover:-translate-y-0.5 hover:bg-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+        className="inline-flex w-full items-center justify-center gap-2 btn-gold rounded-full px-6 py-4 font-semibold transition hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-background"
       >
         <WhatsAppIcon /> Enviar pelo WhatsApp
       </button>

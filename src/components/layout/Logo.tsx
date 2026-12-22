@@ -9,7 +9,7 @@ export function Logo() {
     >
       <span
         aria-hidden="true"
-        className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-br from-emerald-400 to-emerald-700 font-display text-sm font-bold text-[#04130d] ring-1 ring-gold/50"
+        className="flex size-9 items-center justify-center btn-gold rounded-lg font-serif text-lg font-semibold"
       >
         {siteConfig.name
           .split(" ")

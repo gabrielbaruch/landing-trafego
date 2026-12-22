@@ -1,10 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0a0f0d;
-  --color-surface: #111815;
-  --color-muted: #9fb0a8;
-  --color-gold: #d4af37;
+  --color-background: #070807;
+  --color-surface: #0f1110;
+  --color-muted: #a3a8a4;
+  --color-gold: #cfae6d;
+  --color-gold-light: #ead7a8;
+  --font-serif: var(--font-cormorant), Georgia, serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-sora), var(--font-inter), ui-sans-serif, sans-serif;
   --animate-ping-slow: ping 2.5s cubic-bezier(0, 0, 0.2, 1) infinite;
@@ -27,7 +29,7 @@ body {
 }
 
 .text-gradient {
-  background: linear-gradient(100deg, #34d399 0%, #10b981 45%, #d4af37 100%);
+  background: linear-gradient(100deg, #ead7a8 0%, #cfae6d 50%, #a8823f 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -35,8 +37,8 @@ body {
 
 .hero-glow {
   background:
-    radial-gradient(60% 50% at 50% 0%, rgb(16 185 129 / 0.18), transparent 70%),
-    radial-gradient(35% 30% at 85% 20%, rgb(212 175 55 / 0.08), transparent 70%);
+    radial-gradient(55% 45% at 50% 0%, rgb(207 174 109 / 0.12), transparent 70%),
+    radial-gradient(35% 30% at 85% 25%, rgb(16 185 129 / 0.08), transparent 70%);
 }
 
 .grid-pattern {
@@ -88,4 +90,36 @@ body {
 }
 @media (prefers-reduced-motion: reduce) {
   .bar-grow { animation: none; }
+}
+
+/* Alto padrão */
+.btn-gold {
+  background: linear-gradient(135deg, #ead7a8 0%, #cfae6d 45%, #a8823f 100%);
+  color: #14110a;
+  box-shadow: 0 10px 30px -10px rgb(207 174 109 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.35);
+}
+.btn-gold:hover { filter: brightness(1.06); }
+
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 70;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.hairline { background: linear-gradient(90deg, transparent, rgb(207 174 109 / 0.45), transparent); height: 1px; }
+
+/* Faixa rolando da esquerda para a direita */
+@keyframes marquee-ltr {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.marquee { mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.marquee-track { animation: marquee-ltr var(--marquee-duration, 40s) linear infinite; width: max-content; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
 }

@@ -19,7 +19,7 @@ export const siteConfig = {
   /** Deixe vazio ("") para ocultar o e-mail do site. */
   email: "" as string,
   whatsapp: {
-    number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "5500000000000",
+    number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "5514991455548",
     defaultMessage:
       "Olá! Vim pelo site e gostaria de conversar sobre gestão de tráfego pago para o meu negócio.",
   },
